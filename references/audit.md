@@ -35,6 +35,9 @@ Evaluate for both problems and strengths. The checklists under each classificati
 
 ### UX — Flow, Structure & Behavior
 
+`~/.claude/references/ux-laws.md` names the law behind common flow problems (too many choices, far or small targets,
+things to remember between screens, unfamiliar patterns); cite it in a finding's rationale where it fits.
+
 **What to review**: trace through every user-facing flow in scope. Follow the primary path a target persona would take, then the alternate and error paths. Read the routing logic, state transitions, and conditional rendering to understand what actually happens — not just what the happy path shows.
 
 *Task flow & navigation*
